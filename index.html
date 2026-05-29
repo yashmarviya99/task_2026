@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lit Collective - We design experiences that move businesses to the future.">
+  <title>Lit Collective | Future Experiences</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;700;800&family=Outfit:wght@200;300;400;500;700;800&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Glows for Premium Aesthetic -->
+  <div class="bg-glow glow-blue"></div>
+  <div class="bg-glow glow-purple"></div>
+
+  <div class="app-wrapper">
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <!-- Logo -->
+        <div class="logo-container">
+          <a href="#" class="logo-link" id="logo-link">
+            <img src="assates/logo.png" alt="Lit Collective Logo" class="logo-img" onerror="this.src='assates/logo2.png'; this.onerror=function(){this.style.display='none';};">
+            <!-- Fallback SVG logo in case images fail -->
+            <svg class="fallback-logo" viewBox="0 0 24 24" width="32" height="32" style="display: none;">
+              <defs>
+                <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4facfe" />
+                  <stop offset="100%" stop-color="#00f2fe" />
+                </linearGradient>
+              </defs>
+              <path fill="url(#logo-grad)" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-menu" id="nav-menu">
+          <a href="#" class="nav-item active" id="nav-home">
+            <svg class="nav-lightning" viewBox="0 0 24 24" width="12" height="12">
+              <path fill="currentColor" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+            home
+          </a>
+          <a href="#" class="nav-item" id="nav-cases">cases studies</a>
+          <a href="#" class="nav-item" id="nav-about">about us</a>
+          <a href="#" class="nav-item" id="nav-careers">careers</a>
+          <a href="#" class="nav-item" id="nav-what-we-do">what we do</a>
+          <a href="#" class="nav-item" id="nav-contact">contact</a>
+        </nav>
+
+        <!-- Language Selector -->
+        <div class="lang-selector-container">
+          <button class="lang-selector-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false">
+            <!-- Custom US Flag SVG -->
+            <svg class="flag-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16" width="16" height="11">
+              <rect width="24" height="16" fill="#B22234"/>
+              <path d="M0 1.23h24M0 3.69h24M0 6.15h24M0 8.61h24M0 11.07h24M0 13.53h24" stroke="#fff" stroke-width="1.23"/>
+              <rect width="10.8" height="8.61" fill="#3C3B6E"/>
+              <g fill="#fff">
+                <circle cx="1" cy="1" r="0.25"/> <circle cx="3" cy="1" r="0.25"/> <circle cx="5" cy="1" r="0.25"/> <circle cx="7" cy="1" r="0.25"/> <circle cx="9" cy="1" r="0.25"/>
+                <circle cx="2" cy="2.15" r="0.25"/> <circle cx="4" cy="2.15" r="0.25"/> <circle cx="6" cy="2.15" r="0.25"/> <circle cx="8" cy="2.15" r="0.25"/>
+                <circle cx="1" cy="3.3" r="0.25"/> <circle cx="3" cy="3.3" r="0.25"/> <circle cx="5" cy="3.3" r="0.25"/> <circle cx="7" cy="3.3" r="0.25"/> <circle cx="9" cy="3.3" r="0.25"/>
+                <circle cx="2" cy="4.45" r="0.25"/> <circle cx="4" cy="4.45" r="0.25"/> <circle cx="6" cy="4.45" r="0.25"/> <circle cx="8" cy="4.45" r="0.25"/>
+                <circle cx="1" cy="5.6" r="0.25"/> <circle cx="3" cy="5.6" r="0.25"/> <circle cx="5" cy="5.6" r="0.25"/> <circle cx="7" cy="5.6" r="0.25"/> <circle cx="9" cy="5.6" r="0.25"/>
+                <circle cx="2" cy="6.75" r="0.25"/> <circle cx="4" cy="6.75" r="0.25"/> <circle cx="6" cy="6.75" r="0.25"/> <circle cx="8" cy="6.75" r="0.25"/>
+                <circle cx="1" cy="7.9" r="0.25"/> <circle cx="3" cy="7.9" r="0.25"/> <circle cx="5" cy="7.9" r="0.25"/> <circle cx="7" cy="7.9" r="0.25"/> <circle cx="9" cy="7.9" r="0.25"/>
+              </g>
+            </svg>
+            <span class="lang-text">EN-US</span>
+            <svg class="chevron-down" viewBox="0 0 24 24" width="12" height="12">
+              <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/>
+            </svg>
+          </button>
+          
+          <!-- Dropdown Options -->
+          <div class="lang-dropdown" id="lang-dropdown" role="menu">
+            <a href="#" class="lang-option active" role="menuitem" data-lang="EN-US">English (US)</a>
+            <a href="#" class="lang-option" role="menuitem" data-lang="ES-ES">Español</a>
+            <a href="#" class="lang-option" role="menuitem" data-lang="FR-FR">Français</a>
+            <a href="#" class="lang-option" role="menuitem" data-lang="DE-DE">Deutsch</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="hero-container">
+      <!-- Sidebar Badge (Rotated vertical Nominee) -->
+      <aside class="sidebar-badge" aria-label="Nomination status">
+        <div class="badge-w" id="badge-w">w.</div>
+        <div class="badge-nominee-container">
+          <div class="badge-nominee" id="badge-nominee">Nominee</div>
+        </div>
+      </aside>
+
+      <!-- Main Text / CTA Section -->
+      <section class="hero-content">
+        <h1 class="hero-heading" id="hero-heading">
+          We design<br>
+          experiences that<br>
+          move businesses to<br>
+          the future.
+        </h1>
+        
+        <div class="cta-actions">
+          <a href="#" class="btn btn-showreel" id="btn-showreel">
+            <span>Play showreel</span>
+            <svg class="arrow-icon" viewBox="0 0 24 24" width="16" height="16">
+              <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/>
+            </svg>
+          </a>
+          <a href="#" class="btn btn-about" id="btn-about">About us</a>
+        </div>
+
+        <!-- Image Gallery Container -->
+        <div class="gallery-container" id="gallery-container">
+          <div class="gallery-item item-left" id="gallery-left">
+            <img src="assates/main1.png" alt="Lit Collective Left Image">
+          </div>
+          <div class="gallery-item item-center" id="gallery-center">
+            <div class="image-wrapper">
+              <img src="assates/main2.png" alt="Lit Collective Center Image">
+            </div>
+          </div>
+          <div class="gallery-item item-right" id="gallery-right">
+            <img src="assates/main3.png" alt="Lit Collective Right Image">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Partners Logos Section -->
+    <section class="partners-section" id="partners-section">
+      <div class="partners-grid">
+        <!-- Partner 1 -->
+        <div class="partner-logo" id="partner-1">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 1 10 10c0 5.52-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2zm1.91 3.85a7.92 7.92 0 0 0-3.6 1.57A8 8 0 0 0 12 12c0 2.2-1.8 4-4 4a4 4 0 0 0-4-4c0-.66.16-1.28.45-1.83a10 10 0 0 1 13.91-9.15A7.93 7.93 0 0 0 12.46 5.7c.56.03 1.07.09 1.45.15z"/></svg>
+          <span>Triple Whale</span>
+        </div>
+        <!-- Partner 2 -->
+        <div class="partner-logo" id="partner-2">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M12 2A10 10 0 1 0 22 12 10 10 0 0 0 12 2zm1 14.5a2.5 2.5 0 0 1-5 0v-1a1 1 0 0 1 2 0v1a.5.5 0 0 0 1 0v-5a2.5 2.5 0 0 1 5 0v1a1 1 0 0 1-2 0v-1a.5.5 0 0 0-1 0z"/></svg>
+          <span>HANDCASH</span>
+        </div>
+        <!-- Partner 3 -->
+        <div class="partner-logo" id="partner-3">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M12 2L2 22h20L12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
+          <span>AscendEX</span>
+        </div>
+        <!-- Partner 4 -->
+        <div class="partner-logo" id="partner-4">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><circle cx="8" cy="12" r="4" fill="currentColor"/><circle cx="16" cy="12" r="4" fill="currentColor"/></svg>
+          <span>MojoHeads</span>
+        </div>
+        <!-- Partner 5 -->
+        <div class="partner-logo" id="partner-5">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.3 8.3L13 16.5c-.2.4-.6.6-1 .6s-.8-.2-1-.6L8.7 10.3c-.3-.6.2-1.3.9-1.3h4.8c.7 0 1.2.7.9 1.3z"/></svg>
+          <span>@vera</span>
+        </div>
+        <!-- Partner 6 -->
+        <div class="partner-logo" id="partner-6">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M7 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm10 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+          <span>lo FinNet</span>
+        </div>
+        <!-- Partner 7 -->
+        <div class="partner-logo" id="partner-7">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M12 2L2 12l10 10 10-10L12 2z"/></svg>
+          <span>TROVE MATE</span>
+        </div>
+        <!-- Partner 8 -->
+        <div class="partner-logo" id="partner-8">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-10 10v4a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-2a8 8 0 1 1 16 0h-2a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-4a10 10 0 0 0-10-10z"/></svg>
+          <span>FOUNDRY DAO</span>
+        </div>
+        <!-- Partner 9 -->
+        <div class="partner-logo" id="partner-9">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M4 4h16v16H4V4zm2 2v12h12V6H6zm2 2h8v8H8V8z"/></svg>
+          <span>nycrypto™</span>
+        </div>
+        <!-- Partner 10 -->
+        <div class="partner-logo" id="partner-10">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><circle cx="12" cy="8" r="4" fill="currentColor"/><circle cx="12" cy="16" r="4" fill="currentColor"/></svg>
+          <span>SOCLLY</span>
+        </div>
+        <!-- Partner 11 -->
+        <div class="partner-logo" id="partner-11">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg>
+          <span>flywallet</span>
+        </div>
+        <!-- Partner 12 -->
+        <div class="partner-logo" id="partner-12">
+          <svg viewBox="0 0 24 24" class="partner-icon" width="20" height="20"><path fill="currentColor" d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10-10-4.48-10-10c0-2.4 1-4.6 2.6-6.2L12 12V2z"/></svg>
+          <span>dolphin</span>
+        </div>
+      </div>
+
+      <div class="partners-actions">
+        <a href="#" class="btn btn-partners-action" id="btn-what-we-do">
+          <span>What we do</span>
+          <svg class="arrow-icon" viewBox="0 0 24 24" width="16" height="16">
+            <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/>
+          </svg>
+        </a>
+        <a href="#" class="btn btn-partners-action" id="btn-testimonials">Testimonials</a>
+      </div>
+    </section>
+
+    <!-- Split Cards Section -->
+    <section class="split-cards-section" id="split-cards-section">
+      <!-- Left Card (About us) -->
+      <div class="split-card card-left" id="card-left">
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <h2 class="card-text">It's also about creating the best work environment.</h2>
+          <a href="#" class="card-btn-solid" id="btn-card-about">About us</a>
+        </div>
+      </div>
+      <!-- Right Card (Careers) -->
+      <div class="split-card card-right" id="card-right">
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <div class="card-label">
+            <svg class="nav-lightning inline-lightning" viewBox="0 0 24 24" width="12" height="12">
+              <path fill="currentColor" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+            <span>/academy</span>
+          </div>
+          <h2 class="card-text">Sharing knowledge and growing as a community.</h2>
+          <a href="#" class="card-btn-outline" id="btn-card-careers">
+            <span>Careers</span>
+            <svg class="arrow-icon" viewBox="0 0 24 24" width="14" height="14">
+              <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Site Footer -->
+    <footer class="site-footer" id="site-footer">
+      <div class="footer-top">
+        <h2 class="footer-heading">Your business will<br>never be the same</h2>
+        <div class="footer-cta">
+          <a href="#" class="btn btn-footer-outline" id="btn-footer-specialist">
+            <span>Talk to a specialist</span>
+            <svg class="arrow-icon" viewBox="0 0 24 24" width="16" height="16">
+              <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7v9"/>
+            </svg>
+          </a>
+          <a href="#" class="btn btn-footer-solid" id="btn-footer-touch">Get in touch</a>
+        </div>
+      </div>
+      <!-- Interactive Hand Images overlaying the footer -->
+      <img src="assates/img4.png" alt="Lit Collective Hand Pointing Down" class="footer-hand-top">
+      <img src="assates/img5.png" alt="Lit Collective Hand Pointing Up" class="footer-hand-bottom">
+      <div class="footer-bottom">
+        <div class="footer-copyright">Lit Collective © 2022</div>
+        <div class="footer-socials">
+          <a href="#" class="social-link">behance</a>
+          <span class="social-dot">•</span>
+          <a href="#" class="social-link">dribbble</a>
+          <span class="social-dot">•</span>
+          <a href="#" class="social-link">twitter</a>
+          <span class="social-dot">•</span>
+          <a href="#" class="social-link">instagram</a>
+          <span class="social-dot">•</span>
+          <a href="#" class="social-link">medium</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
